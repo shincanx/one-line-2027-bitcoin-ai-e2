@@ -1,0 +1,5 @@
+Bounty: One Line for 2027: Bitcoin and AI (u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0), entry 2.
+Tulis SATU baris maksimal 200 karakter: prediksi jujur Bitcoin + AI agent di 2027.
+Juri menilai on-subject, hedged jujur bukan hype, spesifik bisa terbukti benar/salah akhir 2027, tajam diingat.
+Jangan ulangi sudut entry 1 soal agen settle transaksi BTC / pembayaran mesin sub-$1; pakai konsep baru.
+Build main.py yang menulis entry.txt ke $MAKEFUN_OUTPUT_DIR, README badge make.fun, commit dan push ke repo baru.
